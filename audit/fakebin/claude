@@ -1,0 +1,5 @@
+#!/bin/bash
+# Stand-in for the Claude CLI: records arguments and stdin, never calls out.
+printf 'ARGS %s\n' "$*" >> "$HOME/fake-claude.log"
+[ "${1:-}" = "--help" ] || cat >> "$HOME/fake-claude.log"
+echo '{"type":"result","is_error":false,"result":"{}"}'

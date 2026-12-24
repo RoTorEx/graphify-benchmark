@@ -1,0 +1,8 @@
+{
+  "T1Q1": "sqlite-utils: trace `sqlite-utils upsert data.db t rows.csv --csv --pk id` from the Click command to the SQL that writes rows. Ordered chain of file:line -> symbol.",
+  "T1Q2": "sqlite-utils: where do the errors raised when rows cannot be mapped to a primary key (PrimaryKeyRequired) originate, which library functions raise them, and where are they converted or handled up to the CLI user?",
+  "T1Q3": "sqlite-utils: rows_from_file() changes its return value from a 2-tuple to a 3-tuple (rows, format, encoding). List every production, test and documentation file that must change.",
+  "T2Q1": "miniflux: trace PUT /v1/feeds/{feedID}/refresh from route registration through middleware into the storage writes. Ordered chain of file:line -> symbol.",
+  "T2Q2": "miniflux: follow POLLING_PARSING_ERROR_LIMIT from environment parsing through its accessor to every place that changes behaviour because of it, across modules.",
+  "T2Q3": "miniflux: (*storage.Storage).UserByID gains a required context.Context parameter. List every production and test file that must change. client.Client.UserByID is unaffected."
+}

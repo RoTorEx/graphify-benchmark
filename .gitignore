@@ -1,0 +1,10 @@
+.venv/
+targets/
+vendor/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+.home/
+raw/
+.venv-llm/

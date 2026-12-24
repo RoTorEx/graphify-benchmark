@@ -1,0 +1,27 @@
+#!/bin/bash
+# Run Graphify isolated: scrubbed environment, throwaway HOME, OS sandbox.
+#   NET=deny (default)  no network at all
+#   NET=loopback        only 127.0.0.1, for the mock LLM endpoint
+# Extra environment variables are passed with GFY_ENV="A=1 B=2".
+# Writes are limited to this folder and the system temp dirs; reads of the
+# user's home are limited to this folder and the uv-managed Python.
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd -P)"
+NET="${NET:-deny}"
+PROFILE="$ROOT/.cache/sandbox-$NET.sb"
+mkdir -p "$ROOT/.cache" "$ROOT/.home" "$ROOT/.cache/tmp"
+{
+  echo '(version 1)(allow default)'
+  echo '(deny network*)'
+  [ "$NET" = loopback ] && echo '(allow network* (remote ip "localhost:*"))'
+  echo '(deny file-write*)'
+  echo "(allow file-write* (subpath \"$ROOT\") (literal \"/dev/null\") (literal \"/dev/tty\") (subpath \"/dev/fd\"))"
+  echo "(deny file-read-data (subpath \"$HOME\"))"
+  echo "(allow file-read-data (subpath \"$ROOT\") (subpath \"$HOME/.local/share/uv/python\"))"
+} > "$PROFILE"
+# shellcheck disable=SC2086
+exec /usr/bin/sandbox-exec -f "$PROFILE" /usr/bin/env -i \
+  HOME="$ROOT/.home" TMPDIR="$ROOT/.cache/tmp" LANG=en_US.UTF-8 \
+  PATH="${GFY_PATH:-/usr/bin:/bin}" PYTHONPATH="$ROOT/audit/hook" PYTHONDONTWRITEBYTECODE=1 \
+  ${AUDIT_LOG:+AUDIT_LOG="$AUDIT_LOG"} ${GFY_ENV:-} \
+  "${GFY_BIN:-$ROOT/.venv/bin/graphify}" "$@"
