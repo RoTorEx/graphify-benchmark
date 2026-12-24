@@ -1,0 +1,1 @@
+{"refreshed": [5320, 24976], "cold": [5265, 26274], "ghost_nodes": 55, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 147, "missing_edges": 1445, "missing_edges_by_relation": {"calls": 327, "imports_from": 1046, "references": 67, "embeds": 5}}

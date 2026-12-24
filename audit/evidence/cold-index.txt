@@ -1,0 +1,6 @@
+sqlite-utils run1 {"exit": 0, "wall_s": 6.36, "peak_tree_rss_mb": 510.5, "max_processes": 5}
+sqlite-utils run2 {"exit": 0, "wall_s": 3.34, "peak_tree_rss_mb": 502.0, "max_processes": 5}
+sqlite-utils run3 {"exit": 0, "wall_s": 3.43, "peak_tree_rss_mb": 512.7, "max_processes": 5}
+miniflux run1 {"exit": 0, "wall_s": 4.74, "peak_tree_rss_mb": 1102.4, "max_processes": 11}
+miniflux run2 {"exit": 0, "wall_s": 4.49, "peak_tree_rss_mb": 1065.4, "max_processes": 11}
+miniflux run3 {"exit": 0, "wall_s": 4.34, "peak_tree_rss_mb": 1091.3, "max_processes": 11}

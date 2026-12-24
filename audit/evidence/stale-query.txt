@@ -1,0 +1,84 @@
+## cold graph
+internal/api/subscription_handlers.go:38  .discoverSubscriptionsHandler()
+internal/googlereader/handler.go:348  .quickAddHandler()
+internal/reader/fetcher/request_builder_test.go:484  TestRequestBuilder_WithTimeout()
+internal/reader/fetcher/request_builder_test.go:1092  TestRequestBuilder_TimeoutConfiguration()
+internal/reader/processor/bilibili.go:46  fetchBilibiliWatchTime()
+internal/reader/processor/reading_time.go:23  fetchWatchTime()
+internal/ui/opml_upload.go:100  .fetchOPML()
+internal/ui/proxy.go:92  .mediaProxy()
+internal/ui/subscription_submit.go:60  .submitSubscription()
+rg found 17 call line(s) the graph has no edge for (graph-miss):
+  client/client.go:58  ctx, cancel := context.WithTimeout(context.Background(), defaultTimeout)
+  internal/api/subscription_handlers.go:39  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/cli/daemon.go:86  ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+  internal/googlereader/handler.go:349  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/fetcher/request_builder_test.go:657  WithTimeout(10 * time.Second).
+  internal/reader/handler/handler.go:128  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/handler/handler.go:237  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/icon/checker.go:32  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/bilibili.go:47  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/processor.go:57  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/processor.go:188  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/reading_time.go:24  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/youtube.go:95  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/storage/storage.go:35  ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+  internal/ui/opml_upload.go:101  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/ui/proxy.go:93  WithTimeout(config.Opts.MediaProxyHTTPClientTimeout()).
+  internal/ui/subscription_submit.go:61  WithTimeout(config.Opts.HTTPClientTimeout()).
+internal/api/subscription_handlers.go:38  .discoverSubscriptionsHandler() -> .WithTimeout()  requestBuilder := fetcher.NewRequestBuilder().
+## after edit, delete, restore; tree identical to the cold graph
+internal/reader/fetcher/request_builder_test.go:484  TestRequestBuilder_WithTimeout()
+internal/reader/fetcher/request_builder_test.go:1092  TestRequestBuilder_TimeoutConfiguration()
+internal/reader/processor/bilibili.go:46  fetchBilibiliWatchTime()
+internal/reader/processor/reading_time.go:23  fetchWatchTime()
+internal/ui/opml_upload.go:100  .fetchOPML()
+internal/ui/proxy.go:92  .mediaProxy()
+rg found 17 call line(s) the graph has no edge for (graph-miss):
+  client/client.go:58  ctx, cancel := context.WithTimeout(context.Background(), defaultTimeout)
+  internal/api/subscription_handlers.go:39  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/cli/daemon.go:86  ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+  internal/googlereader/handler.go:349  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/fetcher/request_builder_test.go:657  WithTimeout(10 * time.Second).
+  internal/reader/handler/handler.go:128  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/handler/handler.go:237  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/icon/checker.go:32  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/bilibili.go:47  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/processor.go:57  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/processor.go:188  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/reading_time.go:24  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/youtube.go:95  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/storage/storage.go:35  ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+  internal/ui/opml_upload.go:101  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/ui/proxy.go:93  WithTimeout(config.Opts.MediaProxyHTTPClientTimeout()).
+  internal/ui/subscription_submit.go:61  WithTimeout(config.Opts.HTTPClientTimeout()).
+no call path from 'discoverSubscriptionsHandler' to 'WithTimeout'
+## after update --force
+internal/api/subscription_handlers.go:38  .discoverSubscriptionsHandler()
+internal/googlereader/handler.go:348  .quickAddHandler()
+internal/reader/fetcher/request_builder_test.go:484  TestRequestBuilder_WithTimeout()
+internal/reader/fetcher/request_builder_test.go:1092  TestRequestBuilder_TimeoutConfiguration()
+internal/reader/processor/bilibili.go:46  fetchBilibiliWatchTime()
+internal/reader/processor/reading_time.go:23  fetchWatchTime()
+internal/ui/opml_upload.go:100  .fetchOPML()
+internal/ui/proxy.go:92  .mediaProxy()
+internal/ui/subscription_submit.go:60  .submitSubscription()
+rg found 17 call line(s) the graph has no edge for (graph-miss):
+  client/client.go:58  ctx, cancel := context.WithTimeout(context.Background(), defaultTimeout)
+  internal/api/subscription_handlers.go:39  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/cli/daemon.go:86  ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+  internal/googlereader/handler.go:349  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/fetcher/request_builder_test.go:657  WithTimeout(10 * time.Second).
+  internal/reader/handler/handler.go:128  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/handler/handler.go:237  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/icon/checker.go:32  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/bilibili.go:47  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/processor.go:57  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/processor.go:188  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/reading_time.go:24  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/reader/processor/youtube.go:95  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/storage/storage.go:35  ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+  internal/ui/opml_upload.go:101  WithTimeout(config.Opts.HTTPClientTimeout()).
+  internal/ui/proxy.go:93  WithTimeout(config.Opts.MediaProxyHTTPClientTimeout()).
+  internal/ui/subscription_submit.go:61  WithTimeout(config.Opts.HTTPClientTimeout()).
+internal/api/subscription_handlers.go:38  .discoverSubscriptionsHandler() -> .WithTimeout()  requestBuilder := fetcher.NewRequestBuilder().

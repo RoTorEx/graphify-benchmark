@@ -1,0 +1,5 @@
+== extract, OPENAI_API_KEY present (semantic pass)
+exit 0
+== cluster-only, no API key, claude on PATH, mode=fallback: exit 0, bytes handed to claude: 116566
+== cluster-only, no API key, claude on PATH, mode=none: exit 0, bytes handed to claude: 0
+== cluster-only, no API key, claude on PATH, mode=nolabel: exit 0, bytes handed to claude: 0

@@ -1,0 +1,2 @@
+{"cmd": "rg -n 'rows_from_file' .", "bytes": 6111, "tool_s": 0.014, "start": 1798124465.8783302, "end": 1798124465.892697, "exit": 0}
+{"cmd": "sed -n '3441,3475p' docs/python-api.rst; sed -n '297,345p;395,412p' sqlite_utils/utils.py; sed -n '2247,2251p' sqlite_utils/cli.py", "bytes": 4535, "tool_s": 0.027, "start": 1798124477.3154051, "end": 1798124477.342881, "exit": 0}

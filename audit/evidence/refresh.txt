@@ -1,0 +1,131 @@
+0-baseline ext {"exit": 0, "wall_s": 5.35, "peak_tree_rss_mb": 1146.0, "max_processes": 11}
+0-baseline upd {"exit": 0, "wall_s": 6.56, "peak_tree_rss_mb": 1083.0, "max_processes": 11}
+1-noop extract {"exit": 0, "wall_s": 3.0, "peak_tree_rss_mb": 199.3, "max_processes": 3}
+1-noop update  {"exit": 0, "wall_s": 1.51, "peak_tree_rss_mb": 131.4, "max_processes": 3}
+1-noop cold    {"exit": 0, "wall_s": 6.03, "peak_tree_rss_mb": 1104.4, "max_processes": 11}
+1-noop ext vs cold:
+{"refreshed": [4963, 25967], "cold": [4963, 25967], "ghost_nodes": 0, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 0, "missing_edges": 0}
+1-noop upd vs cold:
+{"refreshed": [5265, 26274], "cold": [5265, 26274], "ghost_nodes": 0, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 0, "missing_edges": 0}
+2-rename-add extract {"exit": 0, "wall_s": 3.8, "peak_tree_rss_mb": 211.8, "max_processes": 4}
+2-rename-add update  {"exit": 0, "wall_s": 3.91, "peak_tree_rss_mb": 325.3, "max_processes": 3}
+2-rename-add cold    {"exit": 0, "wall_s": 5.84, "peak_tree_rss_mb": 1160.4, "max_processes": 11}
+2-rename-add ext vs cold:
+{"refreshed": [4967, 25901], "cold": [4965, 25996], "ghost_nodes": 2, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 2, "missing_edges": 97}
+   ghost node go_pkg_miniflux_app_v2_internal_integration
+   ghost node go_pkg_miniflux_app_v2_internal_urllib
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_integration', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_urllib', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_metrics', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_options', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_parser', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_parser_test', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_integration_integration', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_integration_integration_test', 'imports_from')
+2-rename-add upd vs cold:
+{"refreshed": [5283, 26124], "cold": [5267, 26303], "ghost_nodes": 16, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 31, "missing_edges": 210}
+   ghost node go_pkg_miniflux_app_v2_internal_config
+   ghost node go_pkg_miniflux_app_v2_internal_integration
+   ghost node go_pkg_miniflux_app_v2_internal_locale
+   ghost node go_pkg_miniflux_app_v2_internal_model
+   ghost node go_pkg_miniflux_app_v2_internal_proxyrotator
+   ghost node go_pkg_miniflux_app_v2_internal_reader_fetcher
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_config', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_integration', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_locale', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_model', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_proxyrotator', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_reader_fetcher', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_config', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_metrics', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_metrics_disabled', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_options', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_options_parsing_test', 'imports_from')
+   missing edge ('internal_reader_handler_handler', 'internal_config_parser', 'imports_from')
+3-delete extract {"exit": 0, "wall_s": 6.87, "peak_tree_rss_mb": 209.2, "max_processes": 4}
+3-delete update  {"exit": 0, "wall_s": 7.53, "peak_tree_rss_mb": 209.1, "max_processes": 4}
+3-delete cold    {"exit": 0, "wall_s": 6.22, "peak_tree_rss_mb": 1148.0, "max_processes": 11}
+3-delete ext vs cold:
+{"refreshed": [4966, 25444], "cold": [4961, 25961], "ghost_nodes": 5, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 9, "missing_edges": 526}
+   ghost node go_pkg_miniflux_app_v2_internal_integration
+   ghost node go_pkg_miniflux_app_v2_internal_reader_encoding
+   ghost node go_pkg_miniflux_app_v2_internal_reader_handler
+   ghost node go_pkg_miniflux_app_v2_internal_reader_json
+   ghost node go_pkg_miniflux_app_v2_internal_urllib
+   ghost edge ('internal_googlereader_handler', 'go_pkg_miniflux_app_v2_internal_integration', 'imports_from')
+   ghost edge ('internal_googlereader_handler', 'go_pkg_miniflux_app_v2_internal_reader_handler', 'imports_from')
+   ghost edge ('internal_googlereader_handler', 'go_pkg_miniflux_app_v2_internal_urllib', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_integration', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_urllib', 'imports_from')
+   ghost edge ('internal_reader_parser_parser', 'go_pkg_miniflux_app_v2_internal_reader_json', 'imports_from')
+   missing edge ('api_handler_discoversubscriptionshandler', 'fetcher_requestbuilder_withtimeout', 'calls')
+   missing edge ('googlereader_greaderhandler_quickaddhandler', 'fetcher_requestbuilder_withtimeout', 'calls')
+   missing edge ('internal_api_api_integration_test', 'client_client_test', 'imports_from')
+   missing edge ('internal_api_api_integration_test', 'client_model', 'imports_from')
+   missing edge ('internal_api_api_integration_test', 'client_options_go_client_options', 'imports_from')
+   missing edge ('internal_api_api_integration_test', 'client_request', 'imports_from')
+3-delete upd vs cold:
+{"refreshed": [5315, 25007], "cold": [5263, 26268], "ghost_nodes": 52, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 140, "missing_edges": 1401}
+   ghost node go_pkg_miniflux_app_v2_internal_config
+   ghost node go_pkg_miniflux_app_v2_internal_crypto
+   ghost node go_pkg_miniflux_app_v2_internal_database
+   ghost node go_pkg_miniflux_app_v2_internal_http_request
+   ghost node go_pkg_miniflux_app_v2_internal_http_response
+   ghost node go_pkg_miniflux_app_v2_internal_integration
+   ghost edge ('googlereader_greaderhandler', 'go_type_miniflux_app_v2_internal_storage_storage', 'references')
+   ghost edge ('googlereader_greaderhandler_feediconurl', 'go_type_miniflux_app_v2_internal_model_feed', 'references')
+   ghost edge ('internal_api_integration_server_test', 'go_pkg_miniflux_app_v2_internal_model', 'imports_from')
+   ghost edge ('internal_api_integration_server_test_newregularuser', 'go_type_miniflux_app_v2_client_user', 'references')
+   ghost edge ('internal_api_integration_server_test_requeststatus', 'go_type_miniflux_app_v2_client_user', 'references')
+   ghost edge ('internal_api_subscription_handlers', 'go_pkg_miniflux_app_v2_internal_config', 'imports_from')
+   missing edge ('api_handler_discoversubscriptionshandler', 'fetcher_requestbuilder_withtimeout', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_http_request_context_userid', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_http_response_json_jsonbadrequest', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_http_response_json_jsonnotfound', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_http_response_json_jsonservererror', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_reader_fetcher_request_builder_newrequestbuilder', 'calls')
+4-switch-back extract {"exit": 0, "wall_s": 3.52, "peak_tree_rss_mb": 199.5, "max_processes": 4}
+4-switch-back update  {"exit": 0, "wall_s": 5.95, "peak_tree_rss_mb": 239.3, "max_processes": 4}
+4-switch-back cold    {"exit": 0, "wall_s": 8.16, "peak_tree_rss_mb": 925.6, "max_processes": 11}
+4-switch-back ext vs cold:
+{"refreshed": [4968, 25450], "cold": [4963, 25967], "ghost_nodes": 5, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 9, "missing_edges": 526}
+   ghost node go_pkg_miniflux_app_v2_internal_integration
+   ghost node go_pkg_miniflux_app_v2_internal_reader_encoding
+   ghost node go_pkg_miniflux_app_v2_internal_reader_handler
+   ghost node go_pkg_miniflux_app_v2_internal_reader_json
+   ghost node go_pkg_miniflux_app_v2_internal_urllib
+   ghost edge ('internal_googlereader_handler', 'go_pkg_miniflux_app_v2_internal_integration', 'imports_from')
+   ghost edge ('internal_googlereader_handler', 'go_pkg_miniflux_app_v2_internal_reader_handler', 'imports_from')
+   ghost edge ('internal_googlereader_handler', 'go_pkg_miniflux_app_v2_internal_urllib', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_integration', 'imports_from')
+   ghost edge ('internal_reader_handler_handler', 'go_pkg_miniflux_app_v2_internal_urllib', 'imports_from')
+   ghost edge ('internal_reader_parser_parser', 'go_pkg_miniflux_app_v2_internal_reader_json', 'imports_from')
+   missing edge ('api_handler_discoversubscriptionshandler', 'fetcher_requestbuilder_withtimeout', 'calls')
+   missing edge ('googlereader_greaderhandler_quickaddhandler', 'fetcher_requestbuilder_withtimeout', 'calls')
+   missing edge ('internal_api_api_integration_test', 'client_client_test', 'imports_from')
+   missing edge ('internal_api_api_integration_test', 'client_model', 'imports_from')
+   missing edge ('internal_api_api_integration_test', 'client_options_go_client_options', 'imports_from')
+   missing edge ('internal_api_api_integration_test', 'client_request', 'imports_from')
+4-switch-back upd vs cold:
+{"refreshed": [5320, 24976], "cold": [5265, 26274], "ghost_nodes": 55, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 147, "missing_edges": 1445}
+   ghost node go_pkg_miniflux_app_v2_internal_config
+   ghost node go_pkg_miniflux_app_v2_internal_crypto
+   ghost node go_pkg_miniflux_app_v2_internal_database
+   ghost node go_pkg_miniflux_app_v2_internal_http_request
+   ghost node go_pkg_miniflux_app_v2_internal_http_response
+   ghost node go_pkg_miniflux_app_v2_internal_integration
+   ghost edge ('googlereader_greaderhandler', 'go_type_miniflux_app_v2_internal_storage_storage', 'references')
+   ghost edge ('googlereader_greaderhandler_feediconurl', 'go_type_miniflux_app_v2_internal_model_feed', 'references')
+   ghost edge ('internal_api_integration_server_test', 'go_pkg_miniflux_app_v2_internal_model', 'imports_from')
+   ghost edge ('internal_api_integration_server_test_newregularuser', 'go_type_miniflux_app_v2_client_user', 'references')
+   ghost edge ('internal_api_integration_server_test_requeststatus', 'go_type_miniflux_app_v2_client_user', 'references')
+   ghost edge ('internal_api_subscription_handlers', 'go_pkg_miniflux_app_v2_internal_config', 'imports_from')
+   missing edge ('api_handler_discoversubscriptionshandler', 'fetcher_requestbuilder_withtimeout', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_http_request_context_userid', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_http_response_json_jsonbadrequest', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_http_response_json_jsonnotfound', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_http_response_json_jsonservererror', 'calls')
+   missing edge ('api_handler_discoversubscriptionshandler', 'internal_reader_fetcher_request_builder_newrequestbuilder', 'calls')
+5-force update {"exit": 0, "wall_s": 4.3, "peak_tree_rss_mb": 321.9, "max_processes": 4}
+5-force upd vs cold:
+{"refreshed": [5265, 26274], "cold": [5265, 26274], "ghost_nodes": 0, "ghost_nodes_that_are_repo_symbols": 0, "missing_nodes": 0, "ghost_edges": 0, "missing_edges": 0}

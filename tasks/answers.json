@@ -1,0 +1,89 @@
+{
+ "T1Q1": {
+  "truth": [
+   ["upsert command", "sqlite_utils/cli.py", 1541, "def upsert("],
+   ["insert_upsert_implementation", "sqlite_utils/cli.py", 1592, "insert_upsert_implementation("],
+   ["_insert_docs", "sqlite_utils/cli.py", 1367, "_insert_docs(docs, tracker=tracker)"],
+   ["Table.insert_all", "sqlite_utils/cli.py", 1181, "insert_all("],
+   ["Table.insert_chunk", "sqlite_utils/db.py", 5141, "self.insert_chunk("],
+   ["build_insert_queries_and_params", "sqlite_utils/db.py", 4768, "self.build_insert_queries_and_params("],
+   ["Database.atomic", "sqlite_utils/db.py", 4785, "self.db.atomic()"],
+   ["Database.execute", "sqlite_utils/db.py", 4788, "self.db.execute(query, params)"]
+  ],
+  "direct": {"missed": [], "tool_false": [], "avoidable_steps": []},
+  "graphify": {"missed": [], "tool_false": ["_rows_from_code", "rows", "query", "attach"], "avoidable_steps": [0, 1, 5],
+   "graph_edges_only_missed": ["_insert_docs", "Table.insert_all", "Database.atomic", "Database.execute"],
+   "note": "`chain` returned a wrong path. The calls into _insert_docs and from it to insert_all are not in the graph; both were recovered by reading source."}
+ },
+ "T1Q2": {
+  "truth": [
+   ["definition", "sqlite_utils/db.py", 461, "class PrimaryKeyRequired"],
+   ["raise: empty record", "sqlite_utils/db.py", 4487, "raise PrimaryKeyRequired("],
+   ["raise: missing pk column", "sqlite_utils/db.py", 4594, "raise PrimaryKeyRequired("],
+   ["raise: null pk value", "sqlite_utils/db.py", 4603, "raise PrimaryKeyRequired("],
+   ["raise: no pk at all", "sqlite_utils/db.py", 4962, "raise PrimaryKeyRequired("],
+   ["converted to ClickException", "sqlite_utils/cli.py", 1184, "PrimaryKeyRequired) as e"]
+  ],
+  "direct": {"missed": [], "tool_false": [], "avoidable_steps": [2]},
+  "graphify": {"missed": [], "tool_false": [], "avoidable_steps": [0, 1, 3], "graph_edges_only_missed": [],
+   "note": "One `explain` call returned the definition, all raises and the except clause in 1.2 KB."}
+ },
+ "T1Q3": {
+  "truth": [
+   ["sqlite_utils/utils.py", "sqlite_utils/utils.py", 297, "def rows_from_file("],
+   ["sqlite_utils/cli.py", "sqlite_utils/cli.py", 2249, "rows, format_used = rows_from_file("],
+   ["tests/test_rows_from_file.py", "tests/test_rows_from_file.py", 19, "rows, format = rows_from_file("],
+   ["tests/test_utils.py", "tests/test_utils.py", 66, "rows, _ = utils.rows_from_file("]
+  ],
+  "direct": {"missed": [], "tool_false": ["docs/changelog.rst", "docs/python-api.rst", "docs/reference.rst"], "avoidable_steps": [],
+   "note": "The docs hits were rejected after reading: they pull the docstring in through autofunction and do not state the return value."},
+  "graphify": {"missed": [], "tool_false": [], "avoidable_steps": [1, 2], "graph_edges_only_missed": [],
+   "note": "Docs are not in a --code-only graph, so an extra rg step was needed to rule them out."}
+ },
+ "T2Q1": {
+  "truth": [
+   ["server middleware", "internal/http/server/routes.go", 57, "middleware(appHandler)"],
+   ["mount /v1/", "internal/http/server/routes.go", 38, "api.NewHandler(store, pool)"],
+   ["withCORSHeaders", "internal/api/api.go", 83, "middleware.withCORSHeaders("],
+   ["validateAPIKeyAuth", "internal/api/middleware.go", 38, "validateAPIKeyAuth("],
+   ["validateBasicAuth", "internal/api/middleware.go", 91, "validateBasicAuth("],
+   ["route", "internal/api/api.go", 50, "PUT /v1/feeds/{feedID}/refresh"],
+   ["refreshFeedHandler", "internal/api/feed_handlers.go", 62, "refreshFeedHandler("],
+   ["RefreshFeed", "internal/api/feed_handlers.go", 83, "feedHandler.RefreshFeed("],
+   ["RefreshFeedEntries", "internal/reader/handler/handler.go", 334, "store.RefreshFeedEntries("],
+   ["updateEntry", "internal/storage/entry.go", 352, "s.updateEntry(tx, entry)"],
+   ["createEntry", "internal/storage/entry.go", 355, "s.createEntry(tx, entry)"],
+   ["UpdateFeed", "internal/reader/handler/handler.go", 376, "store.UpdateFeed(originalFeed)"]
+  ],
+  "direct": {"missed": [], "tool_false": [], "avoidable_steps": []},
+  "graphify": {"missed": [], "tool_false": [], "avoidable_steps": [0, 2], "graph_edges_only_missed": ["route"],
+   "note": "The call edges are all present. The graph has no HTTP method or path, so the route string needs source."}
+ },
+ "T2Q2": {
+  "truth": [
+   ["parsing and validation", "internal/config/options.go", 546, "POLLING_PARSING_ERROR_LIMIT"],
+   ["accessor", "internal/config/options.go", 1008, "PollingParsingErrorLimit()"],
+   ["category refresh API", "internal/api/category_handlers.go", 184, "PollingParsingErrorLimit()"],
+   ["refresh-all API", "internal/api/feed_handlers.go", 96, "PollingParsingErrorLimit()"],
+   ["CLI refresh", "internal/cli/refresh_feeds.go", 25, "PollingParsingErrorLimit()"],
+   ["scheduler", "internal/cli/scheduler.go", 23, "PollingParsingErrorLimit()"],
+   ["SQL condition", "internal/storage/batch.go", 50, "parsing_error_count <"],
+   ["navigation counter", "internal/storage/nav_metadata.go", 61, "PollingParsingErrorLimit()"],
+   ["broken feed count", "internal/storage/feed.go", 122, "PollingParsingErrorLimit()"],
+   ["Prometheus metric", "internal/metric/metric.go", 200, "CountAllFeedsWithErrors()"],
+   ["UI badge", "internal/template/templates/common/layout.html", 81, "countErrorFeeds"]
+  ],
+  "direct": {"missed": [], "tool_false": [], "avoidable_steps": []},
+  "graphify": {"missed": ["UI badge"], "tool_false": [], "avoidable_steps": [0, 3],
+   "graph_edges_only_missed": ["parsing and validation", "category refresh API", "refresh-all API", "CLI refresh", "scheduler", "SQL condition", "navigation counter", "broken feed count", "UI badge"],
+   "note": "Every consumer came from the rg fallback inside `callers`. Templates are not in a --code-only graph. One step queried the type NavMetadata instead of the method GetNavMetadata; the method would have led to the UI handlers but not to the template."}
+ },
+ "T2Q3": {
+  "truth": "t2q3_compiler_truth.json",
+  "direct": {"missed": [], "tool_false": ["client/client.go", "client/client_test.go", "internal/api/user_integration_test.go"], "avoidable_steps": [],
+   "note": "The false hits are client.Client.UserByID, visible as such in the hit lines."},
+  "graphify": {"missed": [], "tool_false": ["internal/api/user_integration_test.go"], "avoidable_steps": [],
+   "graph_edges_only_missed": ["internal/fever/integration_server_test.go", "internal/googlereader/integration_server_test.go"],
+   "note": "Graph edges separated the two UserByID methods. The two missed files and the one false hit came from its rg fallback section."}
+ }
+}

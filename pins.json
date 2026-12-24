@@ -1,0 +1,5 @@
+{
+ "graphify": {"url": "https://github.com/Graphify-Labs/graphify", "sha": "93060102f482ff4c757344187fe51b0192bdc3ad", "version": "0.9.133", "path": "vendor/graphify"},
+ "sqlite-utils": {"url": "https://github.com/simonw/sqlite-utils", "sha": "ede1f8ff4d8b0c3de3559bebe92ee57c2d2bc564", "path": "targets/sqlite-utils"},
+ "miniflux": {"url": "https://github.com/miniflux/v2", "sha": "95c80627c8223e526bdfac4b00aea5a86f2342d4", "path": "targets/miniflux"}
+}

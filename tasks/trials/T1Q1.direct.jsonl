@@ -1,0 +1,5 @@
+{"cmd": "sed -n '1099,1130p;1539,1628p' sqlite_utils/cli.py", "bytes": 2370, "tool_s": 0.035, "start": 1798124448.198261, "end": 1798124448.233, "exit": 0}
+{"cmd": "sed -n '1130,1375p' sqlite_utils/cli.py", "bytes": 9262, "tool_s": 0.011, "start": 1798124448.259359, "end": 1798124448.26993, "exit": 0}
+{"cmd": "rg -n 'def (upsert_all|upsert|insert_all|insert_chunk|build_insert_queries|_insert|atomic|execute)\\b|insert_chunk\\(|build_insert_queries\\(|\\.execute\\(query, params|self\\.insert_all\\(' sqlite_utils/db.py", "bytes": 540, "tool_s": 0.02, "start": 1798124448.293809, "end": 1798124448.3141062, "exit": 0}
+{"cmd": "sed -n '4750,4850p;5085,5165p' sqlite_utils/db.py", "bytes": 6861, "tool_s": 0.01, "start": 1798124457.464454, "end": 1798124457.474308, "exit": 0}
+{"cmd": "sed -n '656,690p;947,975p' sqlite_utils/db.py; rg -n '^def upsert|_insert_docs\\(docs|insert_all\\($' sqlite_utils/cli.py", "bytes": 2962, "tool_s": 0.013, "start": 1798124457.496008, "end": 1798124457.508655, "exit": 0}

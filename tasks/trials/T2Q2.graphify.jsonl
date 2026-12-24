@@ -1,0 +1,6 @@
+{"cmd": "graphify query 'POLLING_PARSING_ERROR_LIMIT polling parsing error limit' --budget 1500", "bytes": 5112, "tool_s": 0.681, "start": 1798124479.259232, "end": 1798124479.9403148, "exit": 0}
+{"cmd": "graphify callers PollingParsingErrorLimit", "bytes": 937, "tool_s": 0.293, "start": 1798124479.965824, "end": 1798124480.259219, "exit": 0}
+{"cmd": "graphify callers WithErrorLimit", "bytes": 405, "tool_s": 0.294, "start": 1798124490.272269, "end": 1798124490.566446, "exit": 0}
+{"cmd": "graphify explain PollingParsingErrorLimit", "bytes": 280, "tool_s": 1.042, "start": 1798124490.607311, "end": 1798124491.649782, "exit": 0}
+{"cmd": "graphify callers CountAllFeedsWithErrors; graphify callers NavMetadata | head -12; graphify callers feedScheduler", "bytes": 130, "tool_s": 0.837, "start": 1798124505.9102662, "end": 1798124506.747106, "exit": 0}
+{"cmd": "sed -n '40,56p' internal/storage/batch.go; sed -n '56,95p' internal/storage/nav_metadata.go; sed -n '118,134p' internal/storage/feed.go; sed -n '544,552p;1006,1010p' internal/config/options.go; sed -n '18,42p' internal/cli/scheduler.go", "bytes": 2984, "tool_s": 0.027, "start": 1798124506.777421, "end": 1798124506.804451, "exit": 0}

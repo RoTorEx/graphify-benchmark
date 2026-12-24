@@ -1,0 +1,8 @@
+{"cmd": "graphify chain sqlite_utils/cli.py:upsert Database.execute", "bytes": 488, "tool_s": 0.134, "start": 1798124457.710628, "end": 1798124457.844993, "exit": 0}
+{"cmd": "graphify callees sqlite_utils/cli.py:upsert --depth 2", "bytes": 57, "tool_s": 0.141, "start": 1798124457.868174, "end": 1798124458.0091252, "exit": 0}
+{"cmd": "graphify callees insert_upsert_implementation", "bytes": 473, "tool_s": 0.13, "start": 1798124458.031887, "end": 1798124458.162236, "exit": 0}
+{"cmd": "graphify callees Table.insert_all", "bytes": 2035, "tool_s": 0.134, "start": 1798124458.183419, "end": 1798124458.3177578, "exit": 0}
+{"cmd": "graphify callees Table.insert_chunk", "bytes": 149, "tool_s": 0.145, "start": 1798124458.34246, "end": 1798124458.487045, "exit": 0}
+{"cmd": "graphify callers Table.insert_all", "bytes": 13253, "tool_s": 0.202, "start": 1798124465.26953, "end": 1798124465.4716318, "exit": 0}
+{"cmd": "sed -n '3678,3700p;1143,1186p;1366,1368p' sqlite_utils/cli.py", "bytes": 2509, "tool_s": 0.012, "start": 1798124465.4935439, "end": 1798124465.5053241, "exit": 0}
+{"cmd": "sed -n '5141,5143p;4768,4795p' sqlite_utils/db.py; graphify def Database.execute; graphify def Database.atomic", "bytes": 1225, "tool_s": 0.328, "start": 1798124465.5273259, "end": 1798124465.855111, "exit": 0}

@@ -1,0 +1,35 @@
+{
+ "html_nodes": 0,
+ "config_accessors_called_via_config.Opts": 88,
+ "config.Opts_production_call_lines": 223,
+ "graph_calls_edges_from_production_code_outside_config": 0,
+ "T2Q3_graph_edges_only": {
+  "files": 68,
+  "missing": [
+   "internal/fever/integration_server_test.go",
+   "internal/googlereader/integration_server_test.go"
+  ],
+  "extra": []
+ },
+ "T2Q3_raw_rg_UserByID(": {
+  "files": 73,
+  "missing": [],
+  "extra": [
+   "client/client.go",
+   "client/client_test.go",
+   "internal/api/user_integration_test.go"
+  ]
+ },
+ "T2Q3_rg_store.UserByID(": {
+  "files": 70,
+  "missing": [],
+  "extra": []
+ },
+ "sqlite_utils__insert_docs_edges": [
+  "_insert_docs() calls _find_variables()",
+  "_insert_docs() calls chunks()",
+  "_insert_docs() calls decode_base64_values()",
+  "_insert_docs() calls verify_is_dict()",
+  "insert_upsert_implementation() contains _insert_docs()"
+ ]
+}

@@ -1,0 +1,947 @@
+{
+ "pins": {
+  "graphify": {
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "sha": "93060102f482ff4c757344187fe51b0192bdc3ad",
+   "version": "0.9.133",
+   "path": "vendor/graphify"
+  },
+  "sqlite-utils": {
+   "url": "https://github.com/simonw/sqlite-utils",
+   "sha": "ede1f8ff4d8b0c3de3559bebe92ee57c2d2bc564",
+   "path": "targets/sqlite-utils"
+  },
+  "miniflux": {
+   "url": "https://github.com/miniflux/v2",
+   "sha": "95c80627c8223e526bdfac4b00aea5a86f2342d4",
+   "path": "targets/miniflux"
+  }
+ },
+ "indexing": {
+  "sqlite-utils": {
+   "wall_s": [
+    6.36,
+    3.34,
+    3.43
+   ],
+   "median_wall_s": 3.43,
+   "peak_tree_rss_mb": 512.7,
+   "nodes": 2313,
+   "edges": 6071,
+   "graph_json_bytes": 2467831,
+   "output_dir_kib": 7288
+  },
+  "miniflux": {
+   "wall_s": [
+    4.74,
+    4.49,
+    4.34
+   ],
+   "median_wall_s": 4.49,
+   "peak_tree_rss_mb": 1102.4,
+   "nodes": 4963,
+   "edges": 25967,
+   "graph_json_bytes": 8923398,
+   "output_dir_kib": 25120
+  }
+ },
+ "refresh": [
+  {
+   "step": "0-baseline",
+   "command": "ext",
+   "exit": 0,
+   "wall_s": 5.35,
+   "peak_tree_rss_mb": 1146.0,
+   "max_processes": 11
+  },
+  {
+   "step": "0-baseline",
+   "command": "upd",
+   "exit": 0,
+   "wall_s": 6.56,
+   "peak_tree_rss_mb": 1083.0,
+   "max_processes": 11
+  },
+  {
+   "step": "1-noop",
+   "command": "extract",
+   "exit": 0,
+   "wall_s": 3.0,
+   "peak_tree_rss_mb": 199.3,
+   "max_processes": 3
+  },
+  {
+   "step": "1-noop",
+   "command": "update",
+   "exit": 0,
+   "wall_s": 1.51,
+   "peak_tree_rss_mb": 131.4,
+   "max_processes": 3
+  },
+  {
+   "step": "1-noop",
+   "command": "cold",
+   "exit": 0,
+   "wall_s": 6.03,
+   "peak_tree_rss_mb": 1104.4,
+   "max_processes": 11
+  },
+  {
+   "step": "1-noop",
+   "compare": "ext",
+   "refreshed": [
+    4963,
+    25967
+   ],
+   "cold": [
+    4963,
+    25967
+   ],
+   "ghost_nodes": 0,
+   "ghost_nodes_that_are_repo_symbols": 0,
+   "missing_nodes": 0,
+   "ghost_edges": 0,
+   "missing_edges": 0
+  },
+  {
+   "step": "1-noop",
+   "compare": "upd",
+   "refreshed": [
+    5265,
+    26274
+   ],
+   "cold": [
+    5265,
+    26274
+   ],
+   "ghost_nodes": 0,
+   "ghost_nodes_that_are_repo_symbols": 0,
+   "missing_nodes": 0,
+   "ghost_edges": 0,
+   "missing_edges": 0
+  },
+  {
+   "step": "2-rename-add",
+   "command": "extract",
+   "exit": 0,
+   "wall_s": 3.8,
+   "peak_tree_rss_mb": 211.8,
+   "max_processes": 4
+  },
+  {
+   "step": "2-rename-add",
+   "command": "update",
+   "exit": 0,
+   "wall_s": 3.91,
+   "peak_tree_rss_mb": 325.3,
+   "max_processes": 3
+  },
+  {
+   "step": "2-rename-add",
+   "command": "cold",
+   "exit": 0,
+   "wall_s": 5.84,
+   "peak_tree_rss_mb": 1160.4,
+   "max_processes": 11
+  },
+  {
+   "step": "2-rename-add",
+   "compare": "ext",
+   "refreshed": [
+    4967,
+    25901
+   ],
+   "cold": [
+    4965,
+    25996
+   ],
+   "ghost_nodes": 2,
+   "ghost_nodes_that_are_repo_symbols": 0,
+   "missing_nodes": 0,
+   "ghost_edges": 2,
+   "missing_edges": 97
+  },
+  {
+   "step": "2-rename-add",
+   "compare": "upd",
+   "refreshed": [
+    5283,
+    26124
+   ],
+   "cold": [
+    5267,
+    26303
+   ],
+   "ghost_nodes": 16,
+   "ghost_nodes_that_are_repo_symbols": 0,
+   "missing_nodes": 0,
+   "ghost_edges": 31,
+   "missing_edges": 210
+  },
+  {
+   "step": "3-delete",
+   "command": "extract",
+   "exit": 0,
+   "wall_s": 6.87,
+   "peak_tree_rss_mb": 209.2,
+   "max_processes": 4
+  },
+  {
+   "step": "3-delete",
+   "command": "update",
+   "exit": 0,
+   "wall_s": 7.53,
+   "peak_tree_rss_mb": 209.1,
+   "max_processes": 4
+  },
+  {
+   "step": "3-delete",
+   "command": "cold",
+   "exit": 0,
+   "wall_s": 6.22,
+   "peak_tree_rss_mb": 1148.0,
+   "max_processes": 11
+  },
+  {
+   "step": "3-delete",
+   "compare": "ext",
+   "refreshed": [
+    4966,
+    25444
+   ],
+   "cold": [
+    4961,
+    25961
+   ],
+   "ghost_nodes": 5,
+   "ghost_nodes_that_are_repo_symbols": 0,
+   "missing_nodes": 0,
+   "ghost_edges": 9,
+   "missing_edges": 526
+  },
+  {
+   "step": "3-delete",
+   "compare": "upd",
+   "refreshed": [
+    5315,
+    25007
+   ],
+   "cold": [
+    5263,
+    26268
+   ],
+   "ghost_nodes": 52,
+   "ghost_nodes_that_are_repo_symbols": 0,
+   "missing_nodes": 0,
+   "ghost_edges": 140,
+   "missing_edges": 1401
+  },
+  {
+   "step": "4-switch-back",
+   "command": "extract",
+   "exit": 0,
+   "wall_s": 3.52,
+   "peak_tree_rss_mb": 199.5,
+   "max_processes": 4
+  },
+  {
+   "step": "4-switch-back",
+   "command": "update",
+   "exit": 0,
+   "wall_s": 5.95,
+   "peak_tree_rss_mb": 239.3,
+   "max_processes": 4
+  },
+  {
+   "step": "4-switch-back",
+   "command": "cold",
+   "exit": 0,
+   "wall_s": 8.16,
+   "peak_tree_rss_mb": 925.6,
+   "max_processes": 11
+  },
+  {
+   "step": "4-switch-back",
+   "compare": "ext",
+   "refreshed": [
+    4968,
+    25450
+   ],
+   "cold": [
+    4963,
+    25967
+   ],
+   "ghost_nodes": 5,
+   "ghost_nodes_that_are_repo_symbols": 0,
+   "missing_nodes": 0,
+   "ghost_edges": 9,
+   "missing_edges": 526
+  },
+  {
+   "step": "4-switch-back",
+   "compare": "upd",
+   "refreshed": [
+    5320,
+    24976
+   ],
+   "cold": [
+    5265,
+    26274
+   ],
+   "ghost_nodes": 55,
+   "ghost_nodes_that_are_repo_symbols": 0,
+   "missing_nodes": 0,
+   "ghost_edges": 147,
+   "missing_edges": 1445
+  },
+  {
+   "step": "5-force",
+   "command": "update",
+   "exit": 0,
+   "wall_s": 4.3,
+   "peak_tree_rss_mb": 321.9,
+   "max_processes": 4
+  },
+  {
+   "step": "5-force",
+   "compare": "upd",
+   "refreshed": [
+    5265,
+    26274
+   ],
+   "cold": [
+    5265,
+    26274
+   ],
+   "ghost_nodes": 0,
+   "ghost_nodes_that_are_repo_symbols": 0,
+   "missing_nodes": 0,
+   "ghost_edges": 0,
+   "missing_edges": 0
+  }
+ ],
+ "coverage": {
+  "html_nodes": 0,
+  "config_accessors_called_via_config.Opts": 88,
+  "config.Opts_production_call_lines": 223,
+  "graph_calls_edges_from_production_code_outside_config": 0,
+  "T2Q3_graph_edges_only": {
+   "files": 68,
+   "missing": [
+    "internal/fever/integration_server_test.go",
+    "internal/googlereader/integration_server_test.go"
+   ],
+   "extra": []
+  },
+  "T2Q3_raw_rg_UserByID(": {
+   "files": 73,
+   "missing": [],
+   "extra": [
+    "client/client.go",
+    "client/client_test.go",
+    "internal/api/user_integration_test.go"
+   ]
+  },
+  "T2Q3_rg_store.UserByID(": {
+   "files": 70,
+   "missing": [],
+   "extra": []
+  },
+  "sqlite_utils__insert_docs_edges": [
+   "_insert_docs() calls _find_variables()",
+   "_insert_docs() calls chunks()",
+   "_insert_docs() calls decode_base64_values()",
+   "_insert_docs() calls verify_is_dict()",
+   "insert_upsert_implementation() contains _insert_docs()"
+  ]
+ },
+ "tasks": [
+  {
+   "id": "T1Q1",
+   "target": "sqlite-utils",
+   "question": "sqlite-utils: trace `sqlite-utils upsert data.db t rows.csv --csv --pk id` from the Click command to the SQL that writes rows. Ordered chain of file:line -> symbol.",
+   "truth_items": 8,
+   "ground_truth": [
+    {
+     "item": "upsert command",
+     "file": "sqlite_utils/cli.py",
+     "line": 1541,
+     "contains": "def upsert("
+    },
+    {
+     "item": "insert_upsert_implementation",
+     "file": "sqlite_utils/cli.py",
+     "line": 1592,
+     "contains": "insert_upsert_implementation("
+    },
+    {
+     "item": "_insert_docs",
+     "file": "sqlite_utils/cli.py",
+     "line": 1367,
+     "contains": "_insert_docs(docs, tracker=tracker)"
+    },
+    {
+     "item": "Table.insert_all",
+     "file": "sqlite_utils/cli.py",
+     "line": 1181,
+     "contains": "insert_all("
+    },
+    {
+     "item": "Table.insert_chunk",
+     "file": "sqlite_utils/db.py",
+     "line": 5141,
+     "contains": "self.insert_chunk("
+    },
+    {
+     "item": "build_insert_queries_and_params",
+     "file": "sqlite_utils/db.py",
+     "line": 4768,
+     "contains": "self.build_insert_queries_and_params("
+    },
+    {
+     "item": "Database.atomic",
+     "file": "sqlite_utils/db.py",
+     "line": 4785,
+     "contains": "self.db.atomic()"
+    },
+    {
+     "item": "Database.execute",
+     "file": "sqlite_utils/db.py",
+     "line": 4788,
+     "contains": "self.db.execute(query, params)"
+    }
+   ],
+   "direct": {
+    "steps": 5,
+    "bytes": 21995,
+    "approx_tokens": 5498,
+    "tool_seconds": 0.09,
+    "bytes_without_avoidable_steps": 21995,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [],
+    "note": ""
+   },
+   "graphify": {
+    "steps": 8,
+    "bytes": 20189,
+    "approx_tokens": 5047,
+    "tool_seconds": 1.23,
+    "bytes_without_avoidable_steps": 6391,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [
+     "_rows_from_code",
+     "rows",
+     "query",
+     "attach"
+    ],
+    "note": "`chain` returned a wrong path. The calls into _insert_docs and from it to insert_all are not in the graph; both were recovered by reading source.",
+    "graph_edges_only_recall": 0.5,
+    "graph_edges_only_missed": [
+     "_insert_docs",
+     "Table.insert_all",
+     "Database.atomic",
+     "Database.execute"
+    ]
+   }
+  },
+  {
+   "id": "T1Q2",
+   "target": "sqlite-utils",
+   "question": "sqlite-utils: where do the errors raised when rows cannot be mapped to a primary key (PrimaryKeyRequired) originate, which library functions raise them, and where are they converted or handled up to the CLI user?",
+   "truth_items": 6,
+   "ground_truth": [
+    {
+     "item": "definition",
+     "file": "sqlite_utils/db.py",
+     "line": 461,
+     "contains": "class PrimaryKeyRequired"
+    },
+    {
+     "item": "raise: empty record",
+     "file": "sqlite_utils/db.py",
+     "line": 4487,
+     "contains": "raise PrimaryKeyRequired("
+    },
+    {
+     "item": "raise: missing pk column",
+     "file": "sqlite_utils/db.py",
+     "line": 4594,
+     "contains": "raise PrimaryKeyRequired("
+    },
+    {
+     "item": "raise: null pk value",
+     "file": "sqlite_utils/db.py",
+     "line": 4603,
+     "contains": "raise PrimaryKeyRequired("
+    },
+    {
+     "item": "raise: no pk at all",
+     "file": "sqlite_utils/db.py",
+     "line": 4962,
+     "contains": "raise PrimaryKeyRequired("
+    },
+    {
+     "item": "converted to ClickException",
+     "file": "sqlite_utils/cli.py",
+     "line": 1184,
+     "contains": "PrimaryKeyRequired) as e"
+    }
+   ],
+   "direct": {
+    "steps": 3,
+    "bytes": 6534,
+    "approx_tokens": 1633,
+    "tool_seconds": 0.04,
+    "bytes_without_avoidable_steps": 4833,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [],
+    "note": ""
+   },
+   "graphify": {
+    "steps": 5,
+    "bytes": 6146,
+    "approx_tokens": 1536,
+    "tool_seconds": 1.42,
+    "bytes_without_avoidable_steps": 3645,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [],
+    "note": "One `explain` call returned the definition, all raises and the except clause in 1.2 KB.",
+    "graph_edges_only_recall": 1.0,
+    "graph_edges_only_missed": []
+   }
+  },
+  {
+   "id": "T1Q3",
+   "target": "sqlite-utils",
+   "question": "sqlite-utils: rows_from_file() changes its return value from a 2-tuple to a 3-tuple (rows, format, encoding). List every production, test and documentation file that must change.",
+   "truth_items": 4,
+   "ground_truth": [
+    {
+     "item": "sqlite_utils/utils.py",
+     "file": "sqlite_utils/utils.py",
+     "line": 297,
+     "contains": "def rows_from_file("
+    },
+    {
+     "item": "sqlite_utils/cli.py",
+     "file": "sqlite_utils/cli.py",
+     "line": 2249,
+     "contains": "rows, format_used = rows_from_file("
+    },
+    {
+     "item": "tests/test_rows_from_file.py",
+     "file": "tests/test_rows_from_file.py",
+     "line": 19,
+     "contains": "rows, format = rows_from_file("
+    },
+    {
+     "item": "tests/test_utils.py",
+     "file": "tests/test_utils.py",
+     "line": 66,
+     "contains": "rows, _ = utils.rows_from_file("
+    }
+   ],
+   "direct": {
+    "steps": 2,
+    "bytes": 10646,
+    "approx_tokens": 2661,
+    "tool_seconds": 0.04,
+    "bytes_without_avoidable_steps": 10646,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [
+     "docs/changelog.rst",
+     "docs/python-api.rst",
+     "docs/reference.rst"
+    ],
+    "note": "The docs hits were rejected after reading: they pull the docstring in through autofunction and do not state the return value."
+   },
+   "graphify": {
+    "steps": 5,
+    "bytes": 9726,
+    "approx_tokens": 2431,
+    "tool_seconds": 1.38,
+    "bytes_without_avoidable_steps": 6858,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [],
+    "note": "Docs are not in a --code-only graph, so an extra rg step was needed to rule them out.",
+    "graph_edges_only_recall": 1.0,
+    "graph_edges_only_missed": []
+   }
+  },
+  {
+   "id": "T2Q1",
+   "target": "miniflux",
+   "question": "miniflux: trace PUT /v1/feeds/{feedID}/refresh from route registration through middleware into the storage writes. Ordered chain of file:line -> symbol.",
+   "truth_items": 12,
+   "ground_truth": [
+    {
+     "item": "server middleware",
+     "file": "internal/http/server/routes.go",
+     "line": 57,
+     "contains": "middleware(appHandler)"
+    },
+    {
+     "item": "mount /v1/",
+     "file": "internal/http/server/routes.go",
+     "line": 38,
+     "contains": "api.NewHandler(store, pool)"
+    },
+    {
+     "item": "withCORSHeaders",
+     "file": "internal/api/api.go",
+     "line": 83,
+     "contains": "middleware.withCORSHeaders("
+    },
+    {
+     "item": "validateAPIKeyAuth",
+     "file": "internal/api/middleware.go",
+     "line": 38,
+     "contains": "validateAPIKeyAuth("
+    },
+    {
+     "item": "validateBasicAuth",
+     "file": "internal/api/middleware.go",
+     "line": 91,
+     "contains": "validateBasicAuth("
+    },
+    {
+     "item": "route",
+     "file": "internal/api/api.go",
+     "line": 50,
+     "contains": "PUT /v1/feeds/{feedID}/refresh"
+    },
+    {
+     "item": "refreshFeedHandler",
+     "file": "internal/api/feed_handlers.go",
+     "line": 62,
+     "contains": "refreshFeedHandler("
+    },
+    {
+     "item": "RefreshFeed",
+     "file": "internal/api/feed_handlers.go",
+     "line": 83,
+     "contains": "feedHandler.RefreshFeed("
+    },
+    {
+     "item": "RefreshFeedEntries",
+     "file": "internal/reader/handler/handler.go",
+     "line": 334,
+     "contains": "store.RefreshFeedEntries("
+    },
+    {
+     "item": "updateEntry",
+     "file": "internal/storage/entry.go",
+     "line": 352,
+     "contains": "s.updateEntry(tx, entry)"
+    },
+    {
+     "item": "createEntry",
+     "file": "internal/storage/entry.go",
+     "line": 355,
+     "contains": "s.createEntry(tx, entry)"
+    },
+    {
+     "item": "UpdateFeed",
+     "file": "internal/reader/handler/handler.go",
+     "line": 376,
+     "contains": "store.UpdateFeed(originalFeed)"
+    }
+   ],
+   "direct": {
+    "steps": 4,
+    "bytes": 10746,
+    "approx_tokens": 2686,
+    "tool_seconds": 0.1,
+    "bytes_without_avoidable_steps": 10746,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [],
+    "note": ""
+   },
+   "graphify": {
+    "steps": 8,
+    "bytes": 19963,
+    "approx_tokens": 4990,
+    "tool_seconds": 3.9,
+    "bytes_without_avoidable_steps": 14759,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [],
+    "note": "The call edges are all present. The graph has no HTTP method or path, so the route string needs source.",
+    "graph_edges_only_recall": 0.917,
+    "graph_edges_only_missed": [
+     "route"
+    ]
+   }
+  },
+  {
+   "id": "T2Q2",
+   "target": "miniflux",
+   "question": "miniflux: follow POLLING_PARSING_ERROR_LIMIT from environment parsing through its accessor to every place that changes behaviour because of it, across modules.",
+   "truth_items": 11,
+   "ground_truth": [
+    {
+     "item": "parsing and validation",
+     "file": "internal/config/options.go",
+     "line": 546,
+     "contains": "POLLING_PARSING_ERROR_LIMIT"
+    },
+    {
+     "item": "accessor",
+     "file": "internal/config/options.go",
+     "line": 1008,
+     "contains": "PollingParsingErrorLimit()"
+    },
+    {
+     "item": "category refresh API",
+     "file": "internal/api/category_handlers.go",
+     "line": 184,
+     "contains": "PollingParsingErrorLimit()"
+    },
+    {
+     "item": "refresh-all API",
+     "file": "internal/api/feed_handlers.go",
+     "line": 96,
+     "contains": "PollingParsingErrorLimit()"
+    },
+    {
+     "item": "CLI refresh",
+     "file": "internal/cli/refresh_feeds.go",
+     "line": 25,
+     "contains": "PollingParsingErrorLimit()"
+    },
+    {
+     "item": "scheduler",
+     "file": "internal/cli/scheduler.go",
+     "line": 23,
+     "contains": "PollingParsingErrorLimit()"
+    },
+    {
+     "item": "SQL condition",
+     "file": "internal/storage/batch.go",
+     "line": 50,
+     "contains": "parsing_error_count <"
+    },
+    {
+     "item": "navigation counter",
+     "file": "internal/storage/nav_metadata.go",
+     "line": 61,
+     "contains": "PollingParsingErrorLimit()"
+    },
+    {
+     "item": "broken feed count",
+     "file": "internal/storage/feed.go",
+     "line": 122,
+     "contains": "PollingParsingErrorLimit()"
+    },
+    {
+     "item": "Prometheus metric",
+     "file": "internal/metric/metric.go",
+     "line": 200,
+     "contains": "CountAllFeedsWithErrors()"
+    },
+    {
+     "item": "UI badge",
+     "file": "internal/template/templates/common/layout.html",
+     "line": 81,
+     "contains": "countErrorFeeds"
+    }
+   ],
+   "direct": {
+    "steps": 3,
+    "bytes": 12514,
+    "approx_tokens": 3128,
+    "tool_seconds": 0.1,
+    "bytes_without_avoidable_steps": 12514,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [],
+    "note": ""
+   },
+   "graphify": {
+    "steps": 6,
+    "bytes": 9848,
+    "approx_tokens": 2462,
+    "tool_seconds": 3.17,
+    "bytes_without_avoidable_steps": 4456,
+    "recall": 0.909,
+    "precision": 1.0,
+    "missed": [
+     "UI badge"
+    ],
+    "false_leads_from_tool": [],
+    "note": "Every consumer came from the rg fallback inside `callers`. Templates are not in a --code-only graph. One step queried the type NavMetadata instead of the method GetNavMetadata; the method would have led to the UI handlers but not to the template.",
+    "graph_edges_only_recall": 0.182,
+    "graph_edges_only_missed": [
+     "parsing and validation",
+     "category refresh API",
+     "refresh-all API",
+     "CLI refresh",
+     "scheduler",
+     "SQL condition",
+     "navigation counter",
+     "broken feed count",
+     "UI badge"
+    ]
+   }
+  },
+  {
+   "id": "T2Q3",
+   "target": "miniflux",
+   "question": "miniflux: (*storage.Storage).UserByID gains a required context.Context parameter. List every production and test file that must change. client.Client.UserByID is unaffected.",
+   "truth_items": 70,
+   "ground_truth": [
+    "internal/api/category_handlers.go:114",
+    "internal/api/entry_handlers.go:332",
+    "internal/api/entry_handlers.go:423",
+    "internal/api/entry_handlers.go:495",
+    "internal/api/user_handlers.go:132",
+    "internal/api/user_handlers.go:153",
+    "internal/api/user_handlers.go:17",
+    "internal/api/user_handlers.go:210",
+    "internal/api/user_handlers.go:258",
+    "internal/api/user_handlers.go:68",
+    "internal/fever/integration_server_test.go:67",
+    "internal/googlereader/handler.go:961",
+    "internal/googlereader/integration_server_test.go:65",
+    "internal/googlereader/middleware.go:147",
+    "internal/reader/handler/handler.go:32",
+    "internal/reader/processor/processor.go:31",
+    "internal/ui/about.go:18",
+    "internal/ui/api_key_create.go:16",
+    "internal/ui/api_key_list.go:16",
+    "internal/ui/api_key_save.go:18",
+    "internal/ui/authentication_show.go:16",
+    "internal/ui/authentication_update.go:26",
+    "internal/ui/category_create.go:15",
+    "internal/ui/category_edit.go:16",
+    "internal/ui/category_entries.go:16",
+    "internal/ui/category_entries_all.go:15",
+    "internal/ui/category_entries_starred.go:15",
+    "internal/ui/category_feeds.go:15",
+    "internal/ui/category_list.go:15",
+    "internal/ui/category_remove.go:14",
+    "internal/ui/category_save.go:18",
+    "internal/ui/category_update.go:18",
+    "internal/ui/entry_category.go:16",
+    "internal/ui/entry_feed.go:16",
+    "internal/ui/entry_read.go:16",
+    "internal/ui/entry_scraper.go:33",
+    "internal/ui/entry_search.go:16",
+    "internal/ui/entry_starred.go:16",
+    "internal/ui/entry_tag.go:17",
+    "internal/ui/entry_unread.go:16",
+    "internal/ui/feed_edit.go:17",
+    "internal/ui/feed_entries.go:16",
+    "internal/ui/feed_entries_all.go:15",
+    "internal/ui/feed_list.go:15",
+    "internal/ui/feed_update.go:19",
+    "internal/ui/history_entries.go:16",
+    "internal/ui/integration_show.go:16",
+    "internal/ui/login_show.go:16",
+    "internal/ui/logout.go:14",
+    "internal/ui/oauth2_callback.go:75",
+    "internal/ui/oauth2_unlink.go:42",
+    "internal/ui/opml_import.go:15",
+    "internal/ui/opml_upload.go:22",
+    "internal/ui/opml_upload.go:76",
+    "internal/ui/search.go:16",
+    "internal/ui/session_list.go:15",
+    "internal/ui/settings_show.go:19",
+    "internal/ui/settings_update.go:20",
+    "internal/ui/shared_entries.go:15",
+    "internal/ui/starred_entries.go:15",
+    "internal/ui/starred_entry_category.go:16",
+    "internal/ui/static_manifest.go:63",
+    "internal/ui/subscription_add.go:17",
+    "internal/ui/subscription_bookmarklet.go:21",
+    "internal/ui/subscription_choose.go:19",
+    "internal/ui/subscription_submit.go:23",
+    "internal/ui/tag_entries_all.go:16",
+    "internal/ui/unread_entries.go:16",
+    "internal/ui/unread_entry_category.go:16",
+    "internal/ui/unread_entry_feed.go:16",
+    "internal/ui/user_create.go:16",
+    "internal/ui/user_edit.go:18",
+    "internal/ui/user_edit.go:30",
+    "internal/ui/user_list.go:15",
+    "internal/ui/user_remove.go:15",
+    "internal/ui/user_remove.go:27",
+    "internal/ui/user_save.go:19",
+    "internal/ui/user_update.go:19",
+    "internal/ui/user_update.go:31",
+    "internal/ui/webauthn.go:117",
+    "internal/ui/webauthn.go:200",
+    "internal/ui/webauthn.go:291",
+    "internal/ui/webauthn.go:326",
+    "internal/ui/webauthn.go:76"
+   ],
+   "direct": {
+    "steps": 1,
+    "bytes": 7632,
+    "approx_tokens": 1908,
+    "tool_seconds": 0.03,
+    "bytes_without_avoidable_steps": 7632,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [
+     "client/client.go",
+     "client/client_test.go",
+     "internal/api/user_integration_test.go"
+    ],
+    "note": "The false hits are client.Client.UserByID, visible as such in the hit lines."
+   },
+   "graphify": {
+    "steps": 1,
+    "bytes": 5148,
+    "approx_tokens": 1287,
+    "tool_seconds": 0.38,
+    "bytes_without_avoidable_steps": 5148,
+    "recall": 1.0,
+    "precision": 1.0,
+    "missed": [],
+    "false_leads_from_tool": [
+     "internal/api/user_integration_test.go"
+    ],
+    "note": "Graph edges separated the two UserByID methods. The two missed files and the one false hit came from its rg fallback section.",
+    "graph_edges_only_recall": 0.971,
+    "graph_edges_only_missed": [
+     "internal/fever/integration_server_test.go",
+     "internal/googlereader/integration_server_test.go"
+    ]
+   }
+  }
+ ],
+ "totals": {
+  "direct": {
+   "steps": 18,
+   "bytes": 70067,
+   "approx_tokens": 17514,
+   "tool_seconds": 0.4,
+   "bytes_without_avoidable_steps": 68366
+  },
+  "graphify": {
+   "steps": 33,
+   "bytes": 71020,
+   "approx_tokens": 17753,
+   "tool_seconds": 11.48,
+   "bytes_without_avoidable_steps": 41257
+  }
+ }
+}

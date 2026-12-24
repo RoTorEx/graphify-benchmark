@@ -1,0 +1,5 @@
+{"cmd": "graphify callers rows_from_file", "bytes": 1821, "tool_s": 0.224, "start": 1798124465.915725, "end": 1798124466.139494, "exit": 0}
+{"cmd": "graphify affected rows_from_file --depth 1", "bytes": 1660, "tool_s": 0.618, "start": 1798124466.210361, "end": 1798124466.8280451, "exit": 0}
+{"cmd": "graphify tests rows_from_file", "bytes": 1208, "tool_s": 0.499, "start": 1798124466.851836, "end": 1798124467.35104, "exit": 0}
+{"cmd": "rg -n 'rows_from_file' docs/python-api.rst docs/reference.rst README.md; sed -n '3441,3475p' docs/python-api.rst", "bytes": 1920, "tool_s": 0.021, "start": 1798124477.25927, "end": 1798124477.2807438, "exit": 0}
+{"cmd": "sed -n '297,345p;395,412p' sqlite_utils/utils.py; sed -n '2247,2251p' sqlite_utils/cli.py", "bytes": 3117, "tool_s": 0.017, "start": 1798124477.3821812, "end": 1798124477.3990998, "exit": 0}

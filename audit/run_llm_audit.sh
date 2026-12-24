@@ -14,9 +14,9 @@ for mode in fallback none nolabel; do
   extra=(); env=""
   [ $mode = none ] && env="GRAPHIFY_BACKEND=none"
   [ $mode = nolabel ] && extra=(--no-label)
-  before=$(wc -c < .home/fake-claude.log 2>/dev/null || echo 0)
+  before=$(cat .home/fake-claude.log 2>/dev/null | wc -c)
   AUDIT_LOG=$ROOT/raw/llm/$mode-audit.jsonl GFY_PATH="$ROOT/audit/fakebin:/usr/bin:/bin" GFY_ENV="$env" \
     scripts/gfy cluster-only "raw/llm/$mode" --no-viz ${extra[@]+"${extra[@]}"} > "raw/llm/$mode.log" 2>&1; code=$?
-  after=$(wc -c < .home/fake-claude.log 2>/dev/null || echo 0)
+  after=$(cat .home/fake-claude.log 2>/dev/null | wc -c)
   echo "== cluster-only, no API key, claude on PATH, mode=$mode: exit $code, bytes handed to claude: $((after - before))"
 done

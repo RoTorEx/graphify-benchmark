@@ -1,0 +1,7 @@
+sqlite-utils base install, 3 cold runs: {'write': 282, 'exec': 9}
+miniflux base install, 3 cold runs: {'write': 1770, 'exec': 9}
+openai extra installed, extract --code-only:
+{"kind": "net:socket.bind", "detail": "(('::1', 0),)"}
+{"kind": "net:socket.getaddrinfo", "detail": "('openaipublic.blob.core.windows.net', 443, 2, 1, 0)"}
+{"kind": "net:socket.bind", "detail": "(('::1', 0),)"}
+{"kind": "net:socket.getaddrinfo", "detail": "('openaipublic.blob.core.windows.net', 443, 2, 1, 0)"}

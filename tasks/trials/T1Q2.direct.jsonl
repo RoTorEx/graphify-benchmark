@@ -1,0 +1,3 @@
+{"cmd": "rg -n PrimaryKeyRequired", "bytes": 2422, "tool_s": 0.014, "start": 1798124457.560129, "end": 1798124457.5739572, "exit": 0}
+{"cmd": "sed -n '4480,4490p;4590,4606p;4955,4966p' sqlite_utils/db.py; sed -n '1178,1186p' sqlite_utils/cli.py", "bytes": 2411, "tool_s": 0.011, "start": 1798124457.594482, "end": 1798124457.605168, "exit": 0}
+{"cmd": "rg -n 'def |insert_upsert_implementation\\(|insert_all\\(|insert_chunk\\(|build_insert_queries_and_params\\(' sqlite_utils/db.py sqlite_utils/cli.py | rg 'insert|upsert|bulk|lookup'", "bytes": 1701, "tool_s": 0.012, "start": 1798124457.6257632, "end": 1798124457.6376908, "exit": 0}

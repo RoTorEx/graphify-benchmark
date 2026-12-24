@@ -1,0 +1,5 @@
+{"cmd": "graphify def PrimaryKeyRequired", "bytes": 61, "tool_s": 0.33, "start": 1798124448.394507, "end": 1798124448.724606, "exit": 0}
+{"cmd": "graphify callers PrimaryKeyRequired", "bytes": 229, "tool_s": 0.158, "start": 1798124448.7489548, "end": 1798124448.907049, "exit": 0}
+{"cmd": "graphify explain PrimaryKeyRequired", "bytes": 1234, "tool_s": 0.499, "start": 1798124448.9318552, "end": 1798124449.4305868, "exit": 0}
+{"cmd": "graphify affected PrimaryKeyRequired --depth 3", "bytes": 2211, "tool_s": 0.422, "start": 1798124449.452262, "end": 1798124449.873832, "exit": 0}
+{"cmd": "sed -n '4480,4490p;4590,4606p;4955,4966p' sqlite_utils/db.py; sed -n '1178,1186p' sqlite_utils/cli.py", "bytes": 2411, "tool_s": 0.011, "start": 1798124457.529092, "end": 1798124457.53986, "exit": 0}
